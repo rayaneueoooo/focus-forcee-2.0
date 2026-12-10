@@ -14,6 +14,7 @@ import {
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { apiRequest, getApiSocketOrigin } from '../utils/api';
+import { LoungeExtras } from '../components/LoungeExtras';
 
 interface ApiUser {
   id: string;
